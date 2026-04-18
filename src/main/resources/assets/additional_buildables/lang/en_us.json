@@ -1,0 +1,9 @@
+{
+  "item.additional_buildables.placeholder_item": "Placeholder Item",
+
+  "block.additional_buildables.andesite_bricks": "Andesite Bricks",
+  "block.additional_buildables.granite_bricks": "Granite Bricks",
+  "block.additional_buildables.diorite_bricks": "Diorite Bricks",
+  "block.additional_buildables.polished_stone": "Polished Stone",
+  "block.additional_buildables.polished_calcite": "Polished Calcite"
+}

@@ -1,5 +1,7 @@
 package net.extremelyfun.additional_buildables;
 
+import net.extremelyfun.additional_buildables.Item.ModItems;
+import net.extremelyfun.additional_buildables.block.ModBlocks;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -11,6 +13,7 @@ public class AdditionalBuildables implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
+        ModItems.registerModItems();
+        ModBlocks.registerModBlocks();
 	}
 }
